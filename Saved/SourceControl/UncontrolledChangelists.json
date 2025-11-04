@@ -1,0 +1,25 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"/Users/natalielim/Documents/Unreal Projects/MyProject2/Content/FirstPerson/Blueprints/BP_BowlingPin.uasset",
+				"/Users/natalielim/Documents/Unreal Projects/MyProject2/Content/FirstPerson/Blueprints/BP_BowlingBall.uasset",
+				"/Users/natalielim/Documents/Unreal Projects/MyProject2/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/RW/86NEGRCF12BZ51G4U33Q60.uasset",
+				"/Users/natalielim/Documents/Unreal Projects/MyProject2/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/CM/DD4WZA5J28TDKGB3LV7N0Z.uasset",
+				"/Users/natalielim/Documents/Unreal Projects/MyProject2/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/1M/9RVL6J88CPFVPE8H5PBRJX.uasset",
+				"/Users/natalielim/Documents/Unreal Projects/MyProject2/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/1P/5W2W7IPXHFK1H6PRBTQE94.uasset",
+				"/Users/natalielim/Documents/Unreal Projects/MyProject2/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/NT/RWP56SQ562S56BJ8MMRMIF.uasset",
+				"/Users/natalielim/Documents/Unreal Projects/MyProject2/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/VN/FXJLRU65RQQ7ZCZHBM28BL.uasset",
+				"/Users/natalielim/Documents/Unreal Projects/MyProject2/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/LS/LCOSYIXZM7DFSFOPNYMNJE.uasset",
+				"/Users/natalielim/Documents/Unreal Projects/MyProject2/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/SE/A4O8AHCMLRBZKPDKECFRRZ.uasset",
+				"/Users/natalielim/Documents/Unreal Projects/MyProject2/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/S8/5NSSRL12YCC290HF3BPZXN.uasset",
+				"/Users/natalielim/Documents/Unreal Projects/MyProject2/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/1U/3IH5F2X6G1A8K95W7SX4ZW.uasset",
+				"/Users/natalielim/Documents/Unreal Projects/MyProject2/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset",
+				"/Users/natalielim/Documents/Unreal Projects/MyProject2/Content/Widgets/WBP_Crosshair.uasset"
+			]
+		}
+	]
+}
